@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>송혜빈 - 포트폴리오</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="clover">🍀</span>
+                <span class="logo-text">송혜빈</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#about" class="nav-link">소개</a></li>
+                <li><a href="#schedule" class="nav-link">시간표</a></li>
+                <li><a href="#projects" class="nav-link">프로젝트</a></li>
+                <li><a href="#qna" class="nav-link">QnA</a></li>
+                <li><a href="#contact" class="nav-link">연락처</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 메인 섹션 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    안녕하세요 <span class="clover">🍀</span><br>
+                    <span class="highlight">송혜빈</span>입니다
+                </h1>
+                <p class="hero-subtitle">AI 융합학부 학생 · 웹 개발자</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="clover">🍀</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <h3>기본 정보</h3>
+                    <div class="info-item">
+                        <strong>학교:</strong>
+                        <span id="school">한국성서대학교 AI 융합학부</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>이름:</strong>
+                        <span id="name">송혜빈</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>관심 분야:</strong>
+                        <span id="interests">인공지능, 소프트웨어</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>경험:</strong>
+                        <span id="experience">cursor을 이용한 웹사이트 개발</span>
+                    </div>
+                </div>
+                <div class="about-card intro-card">
+                    <h3>자기소개</h3>
+                    <p id="introduction">
+                        안녕하세요. 한국성서대학교 AI 융합학부에서 공부하고 있는 송혜빈입니다.<br><br>
+                        저는 기술이 사람의 일상과 사회를 더 나은 방향으로 변화시킬 수 있다는 믿음으로 AI 분야를 공부하고 있습니다. 학부 과정에서 머신러닝·데이터분석·프로그래밍을 배우며 단순히 기술을 사용하는 것을 넘어, 문제를 관찰하고 스스로 해결 방식을 설계하는 과정에 큰 흥미를 느끼게 되었습니다.<br><br>
+                        앞으로는 더 깊은 기술 역량을 갖추기 위해 웹 개발과 AI 모델 활용 능력을 발전시키고, 실제 문제 해결에 적용할 수 있는 실용적인 프로젝트들을 만들어 나가고 싶습니다.<br><br>
+                        또한 협업 과정에서 의견을 조율하고 함께 성장하는 경험을 좋아하기 때문에 다양한 사람들과 함께 의미 있는 결과물을 만드는 개발자가 되는 것이 제 목표입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 시간표 섹션 -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="clover">🍀</span> 시간표
+            </h2>
+            <div class="schedule-grid" id="scheduleGrid">
+                <!-- 시간표 카드들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="clover">🍀</span> Projects
+            </h2>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- 프로젝트 카드들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- QnA 게시판 섹션 -->
+    <section id="qna" class="qna">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="clover">🍀</span> QnA 게시판
+            </h2>
+            <div class="qna-container">
+                <div class="qna-form">
+                    <h3>질문 작성</h3>
+                    <input type="text" id="questionTitle" placeholder="질문 제목을 입력하세요" class="qna-input">
+                    <textarea id="questionContent" placeholder="질문 내용을 입력하세요" class="qna-textarea"></textarea>
+                    <button onclick="addQuestion()" class="btn-primary">질문 등록</button>
+                </div>
+                <div class="qna-list" id="qnaList">
+                    <!-- QnA 항목들이 여기에 동적으로 추가됩니다 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="clover">🍀</span> Contact
+            </h2>
+            <div class="contact-form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="contactName">이름</label>
+                        <input type="text" id="contactName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">이메일</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">메시지</label>
+                        <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 송혜빈. All rights reserved. <span class="clover">🍀</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
